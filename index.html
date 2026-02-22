@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login-Page</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+        }
+
+        .zoom-container {
+            zoom: 0.6;
+            /* Atur skala tampilan di sini */
+            transform-origin: top center;
+        }
+    </style>
+</head>
+<body class="flex justify-center">
+
+    <div class="zoom-container">
+        <div class="relative w-[2110px] h-[975px] bg-[#c589a3] overflow-hidden">
+
+            <div class="absolute top-[50px] left-[50px] w-[2000px] h-[875px] bg-black rounded-[50px] overflow-hidden">
+
+                <div class="absolute top-[32px] left-[32px] w-[1935px] h-[810px] bg-cover bg-center rounded-[30px]"
+                    style="background-image: url('Rectangle 1.png');">
+
+                    <div
+                        class="absolute top-[36px] left-[70px] w-[700px] h-[740px] bg-white rounded-[74px] shadow-2xl overflow-hidden">
+
+                        <div
+                            class="absolute top-[40px] left-[170px] w-[368px] h-[72px] text-[48px] font-bold whitespace-nowrap">
+                            <span class="text-[#f8a39e]">Working</span><span class="text-[#fcbe6b]">Space</span>
+                        </div>
+
+                        <div
+                            class="absolute top-[125px] left-[120px] w-[447px] h-[127px] flex items-start justify-center text-[#ff775f] text-[70px] font-semibold leading-[50px] text-center">
+                            Create<br />Account
+                        </div>
+
+                        <input type="email" placeholder="Email Address"
+                            class="absolute top-[260px] left-[96px] w-[500px] h-[60px] border border-[#f97171] rounded-[25px] px-6 text-[20px] outline-none text-[#8b0e0e] placeholder-[#f97171]/50 bg-transparent" />
+
+                        <div
+                            class="absolute top-[330px] left-[96px] w-[500px] h-[60px] border border-[#f97171] rounded-[25px]">
+                            <input type="password" placeholder="Password"
+                                class="w-full h-full px-6 bg-transparent outline-none text-[20px] text-[#8b0e0e] placeholder-[#f97171]/50" />
+                            <div class="absolute right-[28px] top-[19px] w-[25px] h-[25px] bg-no-repeat bg-contain opacity-50"
+                                style="background-image: url('eye-icon.png');">
+                            </div>
+                        </div>
+
+                        <button
+                            class="absolute top-[400px] left-[95px] w-[500px] h-[60px] bg-[#8b0e0e] border border-[#f97171] rounded-[25px] text-white text-[20px] font-semibold hover:brightness-110 transition-all">
+                            Create account
+                        </button>
+
+                        <div class="absolute top-[480px] w-full text-center text-[#8b0e0e] text-[18px] font-medium">
+                            or sign up with
+                        </div>
+
+                        <div class="absolute top-[520px] left-[220px] w-[255px] h-[60px] flex justify-between z-50">
+                            <a href="http://google.com" target="_blank"
+                                class="w-[65px] h-[60px] bg-[#d9d9d9] rounded-[15px] flex items-center justify-center cursor-pointer hover:bg-gray-300 transition-colors">
+                                <img src="mingcute_google-fill.png" alt="Google"
+                                    class="w-[32px] h-[32px] object-contain">
+                            </a>
+
+                            <a href="mailto:contact@workingspace.com"
+                                class="w-[65px] h-[60px] bg-[#d9d9d9] rounded-[15px] flex items-center justify-center cursor-pointer hover:bg-gray-300 transition-colors">
+                                <img src="ic_outline-email.png" alt="Email" class="w-[32px] h-[32px] object-contain">
+                            </a>
+
+                            <a href="https://github.com" target="_blank"
+                                class="w-[65px] h-[60px] bg-[#d9d9d9] rounded-[15px] flex items-center justify-center cursor-pointer hover:bg-gray-300 transition-colors">
+                                <img src="mdi_github.png" alt="GitHub" class="w-[32px] h-[32px] object-contain">
+                            </a>
+                        </div>
+
+                        <div class="absolute top-[590px] left-[110px] w-[472px] text-center text-[16px] leading-[24px]">
+                            <span class="text-[#8b0e0e] font-light">By creating an account you agree to
+                                workingspace</span><br />
+                            <span class="text-[#ffa07a] font-light">Terms of Services and Privacy Policy.</span>
+                        </div>
+
+                        <div class="absolute top-[690px] w-full text-center text-[18px]">
+                            <span class="text-[#8b0e0e]">Have an account?</span>
+                            <a href="login.html" class="text-[#ff775f] font-bold ml-1 hover:underline">Log in</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

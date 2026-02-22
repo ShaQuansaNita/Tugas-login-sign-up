@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page - Fixed</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="m-0 p-0 bg-gray-100 overflow-hidden">
+    <div class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+
+        <div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('background\ login.jpg');"></div>
+
+        <div class="relative z-10 flex flex-row items-center justify-center w-full max-w-7xl px-10">
+
+            <div class="z-30 w-[40%] aspect-[3/4] max-h-[80vh] bg-cover bg-center rounded-[40px] shadow-2xl"
+                style="background-image: url('https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-02-21/oZSUE8piyF.png');">
+            </div>
+
+            <div class="relative z-20 -ml-20 w-[60%] aspect-video bg-cover bg-center rounded-[35px] shadow-2xl flex flex-col items-center p-8 lg:p-12"
+                style="background-image: url('https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-02-21/Zdss7dN8UE.png');">
+
+                <h1 class="text-4xl lg:text-3xl font-bold text-[#741418] mb-8 lg:mb-12">Login</h1>
+
+                <div class="w-full max-w-md flex flex-col gap-6">
+
+                    <div class="w-full border-b-4 border-[#973743]/20">
+                        <label class="block text-lg font-medium text-[#973743]">Email</label>
+                        <input type="email" class="w-full bg-transparent outline-none py-2 text-lg text-[#510a13]">
+                    </div>
+
+                    <div class="w-full border-b-4 border-[#973743]/20">
+                        <label class="block text-xl font-medium text-[#973743]">Password</label>
+                        <input type="password" class="w-full bg-transparent outline-none py-2 text-lg text-[#510a13]">
+                    </div>
+
+                    <button
+                        class="w-full h-16 mt-6 bg-cover bg-center rounded-full text-2xl font-bold text-[#973743] shadow-md transition-transform hover:scale-105 active:scale-95 flex items-center justify-center"
+                        style="background-image: url('https://codia-f2c.s3.us-west-1.amazonaws.com/image/2026-02-21/4uuTM45KxN.png');">
+                        Login
+                    </button>
+
+                    <div class="flex justify-between w-full mt-2">
+                        <a href="index.html" class="text-sm font-light text-[#510a13] hover:underline">Create an account</a>
+                        <a href="#" class="text-sm font-light text-[#500912] hover:underline">Forgot password</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
